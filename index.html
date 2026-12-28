@@ -4,635 +4,1378 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Simmu ♡</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Happy Birthday Simmu ❤️</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    background: #f5eee2;
-    color: #57483b;
-    font-family: 'Cormorant Garamond', serif;
-    text-align: center;
+    background: #f8efdf;
+    color: #624139;
+    font-family: 'Playfair Display', Georgia, serif;
+    overflow-x: hidden;
 }
 
-header {
-    padding: 25px 15px;
-    background: #e9ddca;
-    border-bottom: 1px solid #cbb99e;
+body.locked {
+    overflow: hidden;
 }
 
-header h1 {
-    font-family: 'Dancing Script', cursive;
-    font-size: 42px;
-}
-
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 15px;
-}
-
-nav button, .main-btn {
-    background: #a78c70;
-    color: white;
-    border: none;
-    padding: 11px 19px;
-    border-radius: 25px;
+button {
     cursor: pointer;
     font-family: inherit;
-    font-size: 17px;
-    transition: 0.3s;
 }
 
-nav button:hover, .main-btn:hover {
-    background: #80664e;
-    transform: translateY(-2px);
+.hidden {
+    display: none !important;
 }
 
-.page {
-    display: none;
-    padding: 35px 18px 100px;
-    max-width: 850px;
-    margin: auto;
-    animation: fade 0.6s;
+h1, h2, h3 {
+    font-family: 'Caveat', cursive;
+    color: #a24459;
 }
 
-.page.active {
-    display: block;
-}
-
-@keyframes fade {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-.script {
-    font-family: 'Dancing Script', cursive;
-    font-size: 35px;
+h2 {
+    font-size: clamp(36px, 6vw, 60px);
     margin-bottom: 15px;
 }
 
 p {
-    font-size: 20px;
-    line-height: 1.6;
-    margin: 12px 0;
+    line-height: 1.7;
 }
 
-.hero-photo {
-    width: min(85%, 340px);
-    height: 380px;
+.main-btn {
+    background: #a84960;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-size: 18px;
+    margin: 12px 5px;
+    box-shadow: 0 5px 15px #8c435133;
+    transition: transform .25s, background .25s;
+}
+
+.main-btn:hover {
+    background: #90364e;
+    transform: scale(1.05);
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 20px;
+    text-align: center;
+    scroll-margin-top: 80px;
+}
+
+/* OPENING PAPER ROSE */
+
+#opening {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: radial-gradient(circle, #fffaf0, #e8d2b5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: opacity 1s;
+}
+
+#opening h1 {
+    font-size: clamp(40px, 8vw, 70px);
+}
+
+.rose-scene {
+    position: relative;
+    width: 280px;
+    height: 320px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+}
+
+.rose {
+    position: absolute;
+    width: 200px;
+    height: 190px;
+    top: 20px;
+    left: 40px;
+    z-index: 3;
+}
+
+.petal {
+    position: absolute;
+    border-radius: 50% 50% 45% 45%;
+    box-shadow: inset 0 -8px 15px #8e183c55,
+                0 4px 7px #61203533;
+    transform-origin: bottom center;
+    transition: transform 1.5s ease, opacity 1.2s;
+}
+
+.p1 {
+    width: 110px;
+    height: 140px;
+    left: 15px;
+    top: 30px;
+    background: #d64d68;
+    transform: rotate(-38deg);
+}
+
+.p2 {
+    width: 110px;
+    height: 140px;
+    right: 15px;
+    top: 30px;
+    background: #e2647c;
+    transform: rotate(38deg);
+}
+
+.p3 {
+    width: 110px;
+    height: 145px;
+    left: 45px;
+    top: 0;
+    background: #ed8194;
+}
+
+.p4 {
+    width: 95px;
+    height: 110px;
+    left: 22px;
+    top: 48px;
+    background: #bd3658;
+    transform: rotate(-25deg);
+}
+
+.p5 {
+    width: 95px;
+    height: 110px;
+    right: 22px;
+    top: 48px;
+    background: #e55b76;
+    transform: rotate(25deg);
+}
+
+.p6 {
+    width: 75px;
+    height: 85px;
+    left: 63px;
+    top: 35px;
+    background: #a91f45;
+    transform: rotate(15deg);
+}
+
+.p7 {
+    width: 50px;
+    height: 57px;
+    left: 75px;
+    top: 42px;
+    background: #f17b90;
+    transform: rotate(-20deg);
+}
+
+.stem {
+    position: absolute;
+    width: 9px;
+    height: 135px;
+    top: 172px;
+    left: 136px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #47643b, #8da873);
+    transition: opacity 1s;
+}
+
+.leaf {
+    position: absolute;
+    width: 75px;
+    height: 33px;
+    background: #78985e;
+    border-radius: 0 90% 0 90%;
+    transition: opacity 1s;
+}
+
+.leaf.left {
+    top: 215px;
+    left: 70px;
+    transform: rotate(20deg);
+}
+
+.leaf.right {
+    top: 245px;
+    left: 140px;
+    transform: rotate(-35deg);
+}
+
+.rose-scene.open .p1 {
+    transform: translate(-100px,-35px) rotate(-95deg);
+    opacity: 0;
+}
+
+.rose-scene.open .p2 {
+    transform: translate(100px,-35px) rotate(95deg);
+    opacity: 0;
+}
+
+.rose-scene.open .p3 {
+    transform: translateY(-120px);
+    opacity: 0;
+}
+
+.rose-scene.open .p4 {
+    transform: translate(-80px,40px) rotate(-100deg);
+    opacity: 0;
+}
+
+.rose-scene.open .p5 {
+    transform: translate(80px,40px) rotate(100deg);
+    opacity: 0;
+}
+
+.rose-scene.open .p6,
+.rose-scene.open .p7,
+.rose-scene.open .stem,
+.rose-scene.open .leaf {
+    opacity: 0;
+}
+
+.rose-photo {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    width: 175px;
+    height: 225px;
     object-fit: cover;
-    border: 10px solid #fffaf1;
-    box-shadow: 0 5px 20px #9b826455;
-    margin: 25px auto;
-    transform: rotate(-2deg);
+    border: 9px solid white;
+    border-bottom: 25px solid white;
+    box-shadow: 0 8px 20px #76513a55;
+    opacity: 0;
+    transform: translate(-50%,60px) scale(.3) rotate(-20deg);
+    transition: all 1.5s ease;
+    z-index: 2;
 }
 
-.paper {
-    background: #fffaf1;
-    padding: 28px;
-    margin: 22px auto;
-    max-width: 650px;
-    border: 1px solid #dfcfb7;
-    box-shadow: 0 5px 15px #9b826422;
+.rose-scene.open .rose-photo {
+    opacity: 1;
+    transform: translate(-50%,10px) scale(1) rotate(-6deg);
+}
+
+#roseHint {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    background: #f8efdfef;
+    padding: 12px;
+    border-bottom: 1px solid #d8bfa3;
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: #864552;
+    text-decoration: none;
+    padding: 6px 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #d36b83;
+}
+
+/* HOME */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(60px, 11vw, 110px);
+    line-height: 1;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 13px;
+    color: #8b6c52;
+    margin-bottom: 20px;
+}
+
+.heart {
+    display: inline-block;
+    animation: beat 1.4s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+/* PHOTO ENVELOPE */
+
+.envelope-wrapper {
+    position: relative;
+    width: 290px;
+    height: 220px;
+    margin: 55px auto 20px;
+}
+
+.envelope {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 290px;
+    height: 180px;
+    background: #d7aa83;
+    border: none;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 20px #78513b44;
+    perspective: 1000px;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #e7c29f;
+    clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 0 0 10px 10px;
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105px;
+    background: #c99b75;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top center;
+    transition: transform 1s ease;
+    z-index: 4;
+}
+
+.seal {
+    position: absolute;
+    top: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #a63f56;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    z-index: 5;
+    box-shadow: 0 3px 6px #61343a66;
+    transition: opacity .5s;
+}
+
+.envelope-label {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    width: 100%;
+    z-index: 4;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #744737;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope.open .seal {
+    opacity: 0;
+}
+
+.envelope.open {
+    cursor: default;
+}
+
+#photoHint {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+}
+
+/* POLAROID PHOTOS */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 28px;
+    margin-top: 35px;
+    padding: 15px;
+}
+
+.polaroid {
+    background: #fffdf6;
+    padding: 12px 12px 20px;
+    box-shadow: 0 6px 16px #674b3544;
+    transform: rotate(-3deg);
+    animation: photoAppear .8s both;
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.polaroid p {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+@keyframes photoAppear {
+    from {
+        opacity: 0;
+        translate: 0 -70px;
+        scale: .5;
+    }
+    to {
+        opacity: 1;
+        translate: 0 0;
+        scale: 1;
+    }
+}
+
+/* QUESTION CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.fold-card {
+    background: #fff8eb;
+    border: 1px solid #d6bca0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 12px #7b523322;
+}
+
+.fold-front {
+    width: 100%;
+    border: none;
+    padding: 24px 15px;
+    background: #e8c2bc;
+    color: #793b48;
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+}
+
+.fold-front:hover {
+    background: #dca6ad;
+}
+
+.fold-answer {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height .6s ease, opacity .5s;
+}
+
+.fold-card.active .fold-answer {
+    max-height: 300px;
+    opacity: 1;
+}
+
+.fold-answer p {
+    padding: 22px;
+    font-size: 19px;
+}
+
+/* BIRTHDAY LETTER */
+
+.letter {
+    max-width: 720px;
+    margin: 25px auto;
+    padding: 35px;
+    background: #fff9ed;
+    border: 1px solid #d6b998;
+    box-shadow: 0 8px 20px #73533a22;
+    text-align: left;
     border-radius: 5px;
 }
 
-.photo-grid {
+.letter p {
+    font-family: 'Caveat', cursive;
+    font-size: 28px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* VIDEOS */
+
+.video-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
     margin-top: 25px;
 }
 
-.photo-grid img, .photo-grid video {
+video {
     width: 100%;
-    height: 240px;
-    object-fit: cover;
-    background: #e9ddca;
-    padding: 7px;
-    box-shadow: 0 3px 12px #9b826433;
+    border-radius: 12px;
+    background: #392a26;
 }
 
-.fold-card {
-    background: #fffaf1;
-    border: 1px solid #d8c5aa;
-    padding: 20px;
-    margin: 17px auto;
-    max-width: 600px;
-    border-radius: 7px;
-    cursor: pointer;
-    box-shadow: 0 4px 12px #9b826422;
-}
+/* MUSIC */
 
-.fold-card h3 {
-    font-family: 'Dancing Script', cursive;
-    font-size: 27px;
-}
-
-.fold-content {
-    display: none;
-    padding-top: 15px;
-    font-size: 19px;
-    line-height: 1.6;
-}
-
-.fold-card.open .fold-content {
-    display: block;
-}
-
-.quiz-card {
-    background: #fffaf1;
-    border: 1px solid #d8c5aa;
-    padding: 22px;
+.music-player {
+    max-width: 550px;
     margin: 20px auto;
-    max-width: 600px;
-    border-radius: 8px;
-}
-
-.quiz-card h3 {
-    font-family: 'Dancing Script', cursive;
-    font-size: 27px;
-}
-
-.answer {
-    display: none;
-    margin-top: 15px;
-    padding: 12px;
-    background: #eee3d3;
-    border-radius: 7px;
-    font-size: 20px;
-}
-
-.music-box {
-    background: #fffaf1;
-    border: 1px solid #d8c5aa;
     padding: 25px;
-    margin: 25px auto;
-    max-width: 600px;
-    border-radius: 8px;
+    background: #fff8ec;
+    border: 1px solid #d6b998;
+    border-radius: 15px;
+}
+
+.music-player h3 {
+    font-size: 32px;
 }
 
 audio {
     width: 100%;
-    margin: 15px 0;
+    margin-top: 15px;
 }
 
-.letter {
-    text-align: left;
-    line-height: 1.9;
-    font-size: 20px;
+/* FINAL SURPRISE */
+
+#surprise {
+    min-height: 65vh;
 }
 
-.surprise {
-    display: none;
-    margin-top: 25px;
-    padding: 25px;
-    background: #fffaf1;
-    border-radius: 10px;
-    animation: fade 0.8s;
+#surpriseMessage {
+    margin: 25px auto;
+    max-width: 650px;
+    padding: 30px;
+    background: #fff9ed;
+    border: 2px dashed #cc9d9d;
+    border-radius: 15px;
+    animation: reveal 1s ease;
 }
 
-.music-control {
+#surpriseMessage h3 {
+    font-size: clamp(38px, 7vw, 65px);
+}
+
+#surpriseMessage p {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+}
+
+@keyframes reveal {
+    from { opacity: 0; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* CONFETTI POPPER */
+
+.confetti {
     position: fixed;
-    bottom: 18px;
-    right: 18px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background: #fffaf1;
-    padding: 8px 12px;
-    border-radius: 30px;
-    box-shadow: 0 3px 15px #0002;
-    z-index: 10;
+    top: -20px;
+    width: 10px;
+    height: 15px;
+    pointer-events: none;
+    z-index: 9998;
+    animation: confettiFall linear forwards;
 }
 
-.music-control span {
-    font-size: 15px;
+@keyframes confettiFall {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(115vh) rotate(720deg);
+        opacity: .7;
+    }
 }
 
-.music-control button {
-    background: #a78c70;
-    color: white;
-    border: none;
-    width: 42px;
-    height: 42px;
-    border-radius: 50%;
-    font-size: 22px;
-    cursor: pointer;
+/* FLOATING HEARTS */
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 2;
+    color: #c75b75;
+    animation: floatUp 6s linear forwards;
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: .7; }
+    to { transform: translateY(-110vh); opacity: 0; }
 }
 
 footer {
-    padding: 25px;
-    background: #e9ddca;
-    font-family: 'Dancing Script', cursive;
-    font-size: 22px;
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #d6b998;
+    color: #875d4b;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
 }
 
-@media(max-width: 500px) {
-    header h1 { font-size: 34px; }
-    .hero-photo { height: 300px; }
-    .page { padding-left: 12px; padding-right: 12px; }
+@media(max-width:600px) {
+    section {
+        padding: 45px 15px;
+    }
+
+    nav {
+        gap: 2px;
+    }
+
+    nav a {
+        padding: 5px 7px;
+        font-size: 13px;
+    }
+
+    .letter {
+        padding: 22px;
+    }
+
+    .polaroid img {
+        height: 280px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
 }
 </style>
 </head>
 
-<body>
+<body class="locked">
 
-<!-- BACKGROUND SONG -->
-<audio id="bgMusic" loop preload="auto">
-    <source src="music/background.mp3" type="audio/mpeg">
-</audio>
+<!-- OPENING ROSE -->
 
-<header>
-    <h1>For My Favourite Birthday Girl ♡</h1>
-    <p>A little scrapbook made with love</p>
-</header>
+<div id="opening">
+
+    <h1>For you, Simmu ❤️</h1>
+
+    <button class="rose-scene" id="roseScene"
+            onclick="openRose()"
+            aria-label="Unfold the paper rose">
+
+        <div class="stem"></div>
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+
+        <img class="rose-photo"
+             src="photos/photo1.jpeg"
+             alt="Our first memory">
+
+        <div class="rose">
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+            <div class="petal p5"></div>
+            <div class="petal p6"></div>
+            <div class="petal p7"></div>
+        </div>
+
+    </button>
+
+    <p id="roseHint">Tap the rose to unfold it 🌹</p>
+
+    <button id="enterBtn"
+            class="main-btn hidden"
+            onclick="enterWebsite()">
+        Open your birthday surprise 🎁
+    </button>
+
+</div>
+
+<!-- NAVIGATION -->
 
 <nav>
-    <button onclick="showPage('home')">Home</button>
-    <button onclick="showPage('memories')">Memories</button>
-    <button onclick="showPage('cards')">Little Cards</button>
-    <button onclick="showPage('quiz')">A Little Quiz</button>
-    <button onclick="showPage('letter')">A Letter</button>
-    <button onclick="showPage('surprisePage')">Surprise</button>
+    <a href="#home">Home</a>
+    <a href="#memories">Photos</a>
+    <a href="#questions">Questions</a>
+    <a href="#letter">Letter</a>
+    <a href="#videos">Videos</a>
+    <a href="#music">Music</a>
+    <a href="#surprise">Surprise</a>
 </nav>
 
 <!-- HOME -->
-<section id="home" class="page active">
 
-    <h2 class="script">Happy Birthday, Simmu! ♡</h2>
+<section id="home" class="hero">
 
-    <p>To the girl who deserves all the happiness in the world.</p>
-
-    <img src="photos/photo1.jpeg" class="hero-photo" alt="Our favourite memory">
-
-    <div class="paper">
-        <h2 class="script">Dear Simar,</h2>
-        <p>
-            Today is all about you. So here's a little corner of the internet
-            dedicated to celebrating you, our memories, and all the little
-            things that make you special.
-        </p>
-        <p>Made especially for you, from Chirag ♡</p>
+    <div class="eyebrow">
+        A LITTLE BIRTHDAY SCRAPBOOK
     </div>
 
-    <button class="main-btn" onclick="showPage('memories')">
-        Let's begin ♡
+    <h1>
+        Happy Birthday<br>
+        Simmu <span class="heart">❤️</span>
+    </h1>
+
+    <p>
+        Made with love, memories and a little bit of effort.
+        😭❤️
+    </p>
+
+    <p>
+        Today is all about you, Simar.
+    </p>
+
+    <button class="main-btn"
+            onclick="location.href='#memories'">
+        Explore your scrapbook ↓
     </button>
 
-    <!-- TWO SONGS -->
-    <div class="music-box">
-        <h2 class="script">A little soundtrack ♡</h2>
+</section>
 
-        <p><b>She Ain't Easy — Navan Sandhu</b></p>
-        <p><small>This is our background music. Press the floating music button to play it. cuz yk background music is impotant</small></p>
+<!-- PHOTO ENVELOPE -->
 
-        <hr style="border:0;border-top:1px solid #cbb596;margin:22px 0;">
+<section id="memories">
 
-        <h2 class="script">But this one's OUR song ♡</h2>
+    <h2>Our Memories 📸</h2>
 
-        <p><b>Rang Jo Lagyo</b></p>
-        <p>Some songs just feel like memories. 💌</p>
+    <p>
+        A little envelope filled with our favourite moments.
+    </p>
 
-        <audio id="favouriteSong" controls preload="metadata">
-            <source src="music/rang-jo-lagyo.mp3" type="audio/mpeg">
+    <div class="envelope-wrapper">
+
+        <button class="envelope"
+                id="photoEnvelope"
+                onclick="openEnvelope()"
+                aria-label="Open our photo envelope">
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="seal">♥</div>
+
+            <div class="envelope-label">
+                To Simmu ❤️
+            </div>
+
+        </button>
+
+    </div>
+
+    <p id="photoHint">
+        Click the envelope to open our memories 💌
+    </p>
+
+    <div class="gallery hidden" id="photoGallery">
+
+        <div class="polaroid">
+            <img src="photos/photo1.jpeg" alt="Memory 1">
+            <p>Our favourite moment ❤️</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="photos/photo2.jpeg" alt="Memory 2">
+            <p>Us being us 😭</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="photos/photo3.jpeg" alt="Memory 3">
+            <p>A beautiful memory</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="photos/photo4.jpeg" alt="Memory 4">
+            <p>One for the scrapbook</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="photos/photo5.jpeg" alt="Memory 5">
+            <p>My favourite picture ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUESTIONS -->
+
+<section id="questions">
+
+    <h2>Little Questions for Simmu 💌</h2>
+
+    <p>Click each card to reveal the answer.</p>
+
+    <div class="cards">
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who's the cutest? ♥
+            </button>
+            <div class="fold-answer">
+                <p>
+                    Obviously YOU, Simmu.
+                    No competition. 😭❤️
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who has the best smile?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    Simar, and you already know it! ❤️
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who's the birthday star?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    It's Simmu's day today! 🎂
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who makes ordinary days special?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    You do, Simmu! ❤️
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who's the prettiest birthday girl?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    Simmu, obviously. Case closed. 😭
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who deserves the whole cake?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    YOU! But save me a slice. 🎂😭
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who's my favourite notification?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    Simmu's name popping up on my phone. ❤️
+                </p>
+            </div>
+        </div>
+
+        <div class="fold-card">
+            <button class="fold-front"
+                    onclick="flipCard(this)">
+                Who is this website for?
+            </button>
+            <div class="fold-answer">
+                <p>
+                    For my birthday star, Simmu. 🎁❤️
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BIRTHDAY LETTER -->
+
+<section id="letter">
+
+    <h2>A Letter for You 💌</h2>
+
+    <div class="letter">
+
+        <p>Dear Simmu,</p>
+
+        <p>
+            Happy Birthday! ❤️
+        </p>
+
+        <p>
+            I wanted to make something a little different
+            for you this birthday, so I made this entire
+            website just for you.
+        </p>
+
+        <p>
+            Every photo, every little question and every
+            memory here has a special place in my heart.
+        </p>
+
+        <p>
+            Thank you for all the beautiful moments,
+            the random conversations and the memories
+            we've made together.
+        </p>
+
+        <p>
+            I hope this year brings you endless happiness,
+            success, peace and everything you've wished for.
+        </p>
+
+        <p>
+            And yes, I spent time coding this,
+            so you better like it. 😭
+        </p>
+
+        <p>
+            Happy Birthday once again, Simmu.
+            You deserve a beautiful day. ❤️
+        </p>
+
+        <p>
+            Yours,<br>
+            Chirag
+        </p>
+
+    </div>
+
+</section>
+
+<!-- VIDEO MEMORIES -->
+
+<section id="videos">
+
+    <h2>Our Video Memories 🎥</h2>
+
+    <p>Some moments are better in motion.</p>
+
+    <div class="video-grid">
+
+        <div>
+            <video controls playsinline preload="metadata">
+                <source src="videos/memory1.mp4"
+                        type="video/mp4">
+            </video>
+            <p>Memory No. 1 ❤️</p>
+        </div>
+
+        <div>
+            <video controls playsinline preload="metadata">
+                <source src="videos/memory2.mp4"
+                        type="video/mp4">
+            </video>
+            <p>Memory No. 2 ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MUSIC -->
+
+<section id="music">
+
+    <h2>Our Playlist 🎧</h2>
+
+    <div class="music-player">
+
+        <h3>She Ain't Easy</h3>
+
+        <p>Navan Sandhu</p>
+
+        <audio id="backgroundMusic"
+               controls loop preload="none">
+
+            <source src="music/background.mp3"
+                    type="audio/mpeg">
+
         </audio>
+
     </div>
 
-</section>
+    <div class="music-player">
 
-<!-- MEMORIES -->
-<section id="memories" class="page">
+        <h3>Rang Jo Lagyo ❤️</h3>
 
-    <h2 class="script">Little Moments, Big Memories ♡</h2>
+        <p>Our favourite song</p>
 
-    <p>A few moments worth keeping forever.</p>
+        <audio id="favouriteSong"
+               controls preload="none">
 
-    <div class="photo-grid">
-        <img src="photos/photo2.jpeg" alt="Memory 2">
-        <img src="photos/photo3.jpeg" alt="Memory 3">
-        <img src="photos/photo4.jpeg" alt="Memory 4">
-        <img src="photos/photo5.jpeg" alt="Memory 5">
+            <source src="music/rang-jo-lagyo.mp3"
+                    type="audio/mpeg">
 
-        <video controls>
-            <source src="videos/memory1.mp4" type="video/mp4">
-        </video>
-
-        <video controls>
-            <source src="videos/memory2.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <p class="script">More memories to make... ♡</p>
-
-</section>
-
-<!-- FOLDING CARDS -->
-<section id="cards" class="page">
-
-    <h2 class="script">Open When You Feel Like It ♡</h2>
-
-    <p>Tap each little card to unfold it.</p>
-
-    <div class="fold-card" onclick="toggleCard(this)">
-        <h3>♡ Open when you need a smile</h3>
-        <div class="fold-content">
-            Just a reminder that you make ordinary moments
-            feel a little more special. Keep smiling, Simmu!
-        </div>
-    </div>
-
-    <div class="fold-card" onclick="toggleCard(this)">
-        <h3>♡ Open when you miss our memories</h3>
-        <div class="fold-content">
-            We have so many little moments to look back on,
-            and hopefully a whole lot more waiting for us.
-        </div>
-    </div>
-
-    <div class="fold-card" onclick="toggleCard(this)">
-        <h3>♡ Open when you doubt yourself</h3>
-        <div class="fold-content">
-            Never forget how capable you are.
-            You deserve to be proud of yourself and everything you achieve.
-        </div>
-    </div>
-
-    <div class="fold-card" onclick="toggleCard(this)">
-        <h3>♡ Open just because</h3>
-        <div class="fold-content">
-            No special reason. Just wanted to remind you
-            that you're appreciated. That's it. ♡
-        </div>
-    </div>
-
-</section>
-
-<!-- QUIZ -->
-<section id="quiz" class="page">
-
-    <h2 class="script">A Very Important Quiz ♡</h2>
-
-    <p>Let's see if you know the correct answers!</p>
-
-    <div class="quiz-card">
-        <h3>1. Who's the cutest person ever?</h3>
-        <button class="main-btn" onclick="showAnswer('a1')">Reveal answer</button>
-        <div class="answer" id="a1">
-            Obviously SIMMU. No competition. ♡
-        </div>
-    </div>
-
-    <div class="quiz-card">
-        <h3>2. Who deserves the best birthday ever?</h3>
-        <button class="main-btn" onclick="showAnswer('a2')">Reveal answer</button>
-        <div class="answer" id="a2">
-            You do, birthday girl! 🎂
-        </div>
-    </div>
-
-    <div class="quiz-card">
-        <h3>3. Who is always right?</h3>
-        <button class="main-btn" onclick="showAnswer('a3')">Reveal answer</button>
-        <div class="answer" id="a3">
-            Simmu. Even when the evidence says otherwise. 😂
-        </div>
-    </div>
-
-    <div class="quiz-card">
-        <h3>4. Who deserves endless happiness?</h3>
-        <button class="main-btn" onclick="showAnswer('a4')">Reveal answer</button>
-        <div class="answer" id="a4">
-            My favourite birthday girl, Simar! ♡
-        </div>
-    </div>
-
-    <div class="quiz-card">
-        <h3>5. Who made this entire website?</h3>
-        <button class="main-btn" onclick="showAnswer('a5')">Reveal answer</button>
-        <div class="answer" id="a5">
-            Chirag, obviously. The website developer deserves some credit too. 😂
-        </div>
-    </div>
-
-</section>
-
-<!-- LETTER -->
-<section id="letter" class="page">
-
-    <h2 class="script">A Little Letter For You ♡</h2>
-
-    <div class="paper letter">
-
-        Dear Simmu,
-
-        <br><br>
-
-        Happy Birthday!
-
-        <br><br>
-
-        I hope this year brings you countless reasons to smile,
-        new adventures, beautiful memories, and everything
-        you've been wishing for.
-
-        <br><br>
-
-        I wanted to make something a little different for your birthday,
-        something you could open and revisit whenever you wanted.
-
-        <br><br>
-
-        Thank you for all the laughs, the conversations,
-        and the little moments that become memories.
-
-        <br><br>
-
-        Keep being your wonderful self. Never stop chasing the things
-        that make you happy.
-
-        <br><br>
-
-        Wishing you the happiest birthday ever!
-
-        <br><br>
-
-        With lots of good wishes,
-
-        <br>
-
-        <span style="font-family:'Dancing Script';font-size:30px;">
-            Chirag ♡
-        </span>
+        </audio>
 
     </div>
 
 </section>
 
-<!-- SURPRISE -->
-<section id="surprisePage" class="page">
+<!-- FINAL SURPRISE -->
 
-    <h2 class="script">One Last Little Surprise... ♡</h2>
+<section id="surprise">
 
-    <p>You've reached the final page, Simmu!</p>
+    <h2>One Last Surprise 🎁</h2>
 
-    <button class="main-btn" onclick="revealSurprise()">
-        Open your surprise 🎁
+    <p>
+        You made it to the final page, Simmu.
+    </p>
+
+    <p>
+        There's one more thing waiting for you. 👀
+    </p>
+
+    <button class="main-btn"
+            id="surpriseBtn"
+            onclick="revealSurprise()">
+
+        Reveal your surprise 🎁
+
     </button>
 
-    <div class="surprise" id="surprise">
-        <h2 class="script">HAPPY BIRTHDAY SIMMU! ♡</h2>
+    <div id="surpriseMessage" class="hidden">
+
+        <h3>HAPPY BIRTHDAY SIMMU! 🎂❤️</h3>
 
         <p>
-            May your days be full of laughter,
-            your dreams turn into reality,
-            and your year be absolutely beautiful.
+            You officially unlocked the final surprise. 😭
         </p>
 
-        <p>Here's to more memories, more laughs, and more adventures!</p>
+        <p>
+            I hope this little website made you smile.
+        </p>
 
-        <h2 class="script">Lots of love and best wishes ♡</h2>
-        <p>— Chirag</p>
+        <p>
+            You are the main character today.
+            Always remember how special you are. ❤️
+        </p>
+
+        <p>
+            Here's to more memories,
+            more pictures and more adventures together.
+        </p>
+
+        <h3>Made with love, just for you. ❤️</h3>
+
+        <button class="main-btn"
+                onclick="celebrate()">
+            More confetti 🎉
+        </button>
+
+        <button class="main-btn"
+                onclick="location.href='#home'">
+            Back to the beginning ↑
+        </button>
+
     </div>
 
 </section>
 
 <footer>
-    Made especially for Simmu ♡
+    Made with love for Simmu ❤️
     <br>
-    A little website, a lot of memories.
+    From Chirag
 </footer>
-
-<!-- FLOATING BACKGROUND MUSIC BUTTON -->
-<div class="music-control">
-    <span id="musicStatus">Play our background song ♡</span>
-    <button id="musicButton" onclick="toggleMusic()" aria-label="Play background music">♫</button>
-</div>
 
 <script>
 
-// PAGE NAVIGATION
-function showPage(pageId) {
-    document.querySelectorAll('.page').forEach(page => {
-        page.classList.remove('active');
+/* PAPER ROSE */
+
+let roseOpened = false;
+
+function openRose() {
+
+    if (roseOpened) return;
+
+    roseOpened = true;
+
+    document.getElementById("roseScene")
+        .classList.add("open");
+
+    document.getElementById("roseHint")
+        .textContent = "A little memory for you ❤️";
+
+    setTimeout(function() {
+
+        document.getElementById("enterBtn")
+            .classList.remove("hidden");
+
+    }, 1500);
+}
+
+function enterWebsite() {
+
+    const opening = document.getElementById("opening");
+
+    opening.style.opacity = "0";
+
+    setTimeout(function() {
+
+        opening.style.display = "none";
+
+        document.body.classList.remove("locked");
+
+    }, 1000);
+
+    const music = document.getElementById("backgroundMusic");
+
+    music.volume = 0.35;
+
+    music.play().catch(function() {
+        console.log("Music can be played from the music section.");
     });
 
-    document.getElementById(pageId).classList.add('active');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    celebrate();
 }
 
-// FOLDING CARDS
-function toggleCard(card) {
-    card.classList.toggle('open');
+/* PHOTO ENVELOPE */
+
+let envelopeOpened = false;
+
+function openEnvelope() {
+
+    if (envelopeOpened) return;
+
+    envelopeOpened = true;
+
+    const envelope = document.getElementById("photoEnvelope");
+
+    envelope.classList.add("open");
+
+    document.getElementById("photoHint")
+        .textContent = "Our little collection of memories ❤️";
+
+    setTimeout(function() {
+
+        const gallery = document.getElementById("photoGallery");
+
+        gallery.classList.remove("hidden");
+
+        const photos = gallery.querySelectorAll(".polaroid");
+
+        photos.forEach(function(photo, index) {
+
+            photo.style.animationDelay = (index * 0.25) + "s";
+
+        });
+
+        celebrate();
+
+    }, 800);
 }
 
-// QUIZ ANSWERS
-function showAnswer(id) {
-    const answer = document.getElementById(id);
+/* QUESTION CARDS */
 
-    answer.style.display =
-        answer.style.display === 'block' ? 'none' : 'block';
+function flipCard(button) {
+
+    const card = button.closest(".fold-card");
+
+    card.classList.toggle("active");
+
+    button.setAttribute(
+        "aria-expanded",
+        card.classList.contains("active")
+    );
 }
 
-// FINAL SURPRISE
+document.querySelectorAll(".fold-front").forEach(function(button) {
+
+    button.setAttribute("aria-expanded", "false");
+
+});
+
+/* FINAL SURPRISE */
+
 function revealSurprise() {
-    document.getElementById('surprise').style.display = 'block';
+
+    document.getElementById("surpriseMessage")
+        .classList.remove("hidden");
+
+    document.getElementById("surpriseBtn")
+        .classList.add("hidden");
+
+    celebrate();
+
+    setTimeout(celebrate, 1000);
+    setTimeout(celebrate, 2000);
+
+    document.getElementById("surpriseMessage")
+        .scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
 }
 
-// BACKGROUND MUSIC
-const bgMusic = document.getElementById('bgMusic');
-const musicButton = document.getElementById('musicButton');
-const musicStatus = document.getElementById('musicStatus');
-const favouriteSong = document.getElementById('favouriteSong');
+/* CONFETTI POPPER */
 
-let resumeBackgroundAfterFavourite = false;
+function celebrate() {
 
-bgMusic.volume = 0.20;
+    const colors = [
+        "#e85d75",
+        "#f4c95d",
+        "#c77dff",
+        "#ff85a1",
+        "#88b4f0",
+        "#ff9f68",
+        "#a3c9a8"
+    ];
 
-async function toggleMusic() {
+    for (let i = 0; i < 100; i++) {
 
-    if (bgMusic.paused) {
+        const confetti = document.createElement("div");
 
-        try {
-            await bgMusic.play();
+        confetti.className = "confetti";
 
-            musicButton.textContent = '♫';
-            musicStatus.textContent = 'Now playing ♡';
+        confetti.style.left = Math.random() * 100 + "vw";
 
-        } catch (error) {
-            musicStatus.textContent = 'Check background.mp3 ♡';
-        }
+        confetti.style.backgroundColor =
+            colors[Math.floor(Math.random() * colors.length)];
 
-    } else {
+        confetti.style.width =
+            (6 + Math.random() * 8) + "px";
 
-        bgMusic.pause();
+        confetti.style.height =
+            (8 + Math.random() * 12) + "px";
 
-        musicButton.textContent = '♪';
-        musicStatus.textContent = 'Music paused';
+        confetti.style.borderRadius =
+            Math.random() > 0.5 ? "50%" : "2px";
+
+        confetti.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        confetti.style.animationDelay =
+            Math.random() * 0.7 + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(function() {
+            confetti.remove();
+        }, 6500);
     }
 }
 
-// WHEN RANG JO LAGYO STARTS
-favouriteSong.addEventListener('play', () => {
+/* FLOATING HEARTS */
 
-    resumeBackgroundAfterFavourite = !bgMusic.paused;
+function floatingHeart() {
 
-    if (!bgMusic.paused) {
-        bgMusic.pause();
-        musicButton.textContent = '♪';
-        musicStatus.textContent = 'Favourite song playing ♡';
-    }
+    if (!roseOpened) return;
+
+    const heart = document.createElement("span");
+
+    heart.className = "floating";
+
+    heart.textContent = "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (12 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(floatingHeart, 2000);
+
+/* PREVENT TWO SONGS PLAYING TOGETHER */
+
+const background = document.getElementById("backgroundMusic");
+
+const favourite = document.getElementById("favouriteSong");
+
+background.addEventListener("play", function() {
+    favourite.pause();
 });
 
-// WHEN RANG JO LAGYO ENDS
-favouriteSong.addEventListener('ended', async () => {
-
-    if (resumeBackgroundAfterFavourite) {
-
-        try {
-            await bgMusic.play();
-
-            musicButton.textContent = '♫';
-            musicStatus.textContent = 'Background music resumed ♡';
-
-        } catch (error) {
-            musicStatus.textContent = 'Play background music ♡';
-        }
-    }
-
-    resumeBackgroundAfterFavourite = false;
+favourite.addEventListener("play", function() {
+    background.pause();
 });
 
-// IF THE FAVOURITE SONG IS PAUSED MANUALLY,
-// RESUME BACKGROUND ONLY IF IT WAS PLAYING BEFORE.
-favouriteSong.addEventListener('pause', async () => {
+document.querySelectorAll("video").forEach(function(video) {
 
-    if (favouriteSong.ended) return;
+    video.addEventListener("play", function() {
 
-    if (resumeBackgroundAfterFavourite) {
+        background.pause();
+        favourite.pause();
 
-        try {
-            await bgMusic.play();
+        document.querySelectorAll("video").forEach(function(other) {
 
-            musicButton.textContent = '♫';
-            musicStatus.textContent = 'Background music resumed ♡';
+            if (other !== video) {
+                other.pause();
+            }
 
-        } catch (error) {
-            musicStatus.textContent = 'Play background music ♡';
-        }
+        });
 
-        resumeBackgroundAfterFavourite = false;
-    }
+    });
+
 });
 
 </script>
